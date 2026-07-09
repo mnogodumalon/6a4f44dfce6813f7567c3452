@@ -22,6 +22,8 @@ import PublicFormKunden from '@/pages/public/PublicForm_Kunden';
 // <public:imports>
 // </public:imports>
 // <custom:imports>
+const AuftragAnlegenPage = lazy(() => import('@/pages/intents/AuftragAnlegenPage'));
+const BaudokumentationErfassenPage = lazy(() => import('@/pages/intents/BaudokumentationErfassenPage'));
 // </custom:imports>
 
 export default function App() {
@@ -49,6 +51,8 @@ export default function App() {
                 <Route path="kunden/:id" element={<KundenDetailPage />} />
                 <Route path="admin" element={<AdminPage />} />
                 {/* <custom:routes> */}
+                <Route path="intents/auftrag-anlegen" element={<Suspense fallback={null}><AuftragAnlegenPage /></Suspense>} />
+                <Route path="intents/baudokumentation-erfassen" element={<Suspense fallback={null}><BaudokumentationErfassenPage /></Suspense>} />
                 {/* </custom:routes> */}
               </Route>
             </Routes>
