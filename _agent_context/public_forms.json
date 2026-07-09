@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "monteure",
+      "app_id": "6a4f44c10a9cd6edeaaa163a",
+      "path": "/rest/apps/6a4f44c10a9cd6edeaaa163a/records",
+      "allowed_fields": [
+        "monteur_vorname",
+        "monteur_nachname",
+        "monteur_telefon",
+        "monteur_email"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Monteure — Formular"
+    },
+    {
+      "entity": "auftraege",
+      "app_id": "6a4f44c1a438801cfe0368a7",
+      "path": "/rest/apps/6a4f44c1a438801cfe0368a7/records",
+      "allowed_fields": [
+        "auftragstitel",
+        "auftragsnummer",
+        "baustelle_strasse",
+        "baustelle_hausnummer",
+        "baustelle_plz",
+        "baustelle_ort",
+        "baustelle_geo",
+        "arbeitsbeschreibung",
+        "wunschtermin",
+        "status"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Aufträge — Formular"
+    },
+    {
+      "entity": "baudokumentation",
+      "app_id": "6a4f44c2c5f423a8d05dd8d7",
+      "path": "/rest/apps/6a4f44c2c5f423a8d05dd8d7/records",
+      "allowed_fields": [
+        "aufnahmedatum",
+        "notiz"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Baudokumentation — Formular"
+    },
+    {
+      "entity": "kunden",
+      "app_id": "6a4f44bdeaad8ddc9eff4bc9",
+      "path": "/rest/apps/6a4f44bdeaad8ddc9eff4bc9/records",
+      "allowed_fields": [
+        "vorname",
+        "nachname",
+        "firma",
+        "telefon",
+        "email",
+        "strasse",
+        "hausnummer",
+        "plz",
+        "ort"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Kunden — Formular"
+    }
+  ]
+}

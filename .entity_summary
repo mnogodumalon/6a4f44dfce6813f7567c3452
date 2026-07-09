@@ -1,0 +1,7 @@
+- Monteure (monteure): monteur_vorname[string/text], monteur_nachname[string/text], monteur_telefon[string/tel], monteur_email[string/email]
+- Aufträge (auftraege): auftragstitel[string/text], auftragsnummer[string/text], kunde[applookup/select], baustelle_strasse[string/text], baustelle_hausnummer[string/text], baustelle_plz[string/text], baustelle_ort[string/text], baustelle_geo[geo], arbeitsbeschreibung[string/textarea], monteur[applookup/select], wunschtermin[date/datetimeminute], status[lookup/radio]
+  → kunde links to app_id 6a4f44bdeaad8ddc9eff4bc9
+  → monteur links to app_id 6a4f44c10a9cd6edeaaa163a
+- Baudokumentation (baudokumentation): auftrag[applookup/select], aufnahmedatum[date/date], foto[file], notiz[string/textarea]
+  → auftrag links to app_id 6a4f44c1a438801cfe0368a7
+- Kunden (kunden): vorname[string/text], nachname[string/text], firma[string/text], telefon[string/tel], email[string/email], strasse[string/text], hausnummer[string/text], plz[string/text], ort[string/text]

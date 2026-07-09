@@ -1,0 +1,28 @@
+{
+  "entities": {
+    "Monteure": {
+      "placeholders_set": 4,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Kontakt-Stammdaten (Name, Email, Telefon), keine Berechnung möglich"
+    },
+    "Aufträge": {
+      "placeholders_set": 11,
+      "defaults_keys": ["status", "wunschtermin"],
+      "computed_keys": [],
+      "reason": "Domänen-Entity mit Auftrag, Kunde, Baustelle, Monteur, Termin. Keine Preisfelder, daher keine Kostenberechnung. Status Default auf 'Offen', Wunschtermin auf heute"
+    },
+    "Baudokumentation": {
+      "placeholders_set": 3,
+      "defaults_keys": ["aufnahmedatum"],
+      "computed_keys": [],
+      "reason": "Satelliten-Entity zu Aufträge mit Aufnahmedatum (default heute) und Notiz. Keine Berechnung"
+    },
+    "Kunden": {
+      "placeholders_set": 9,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Kontakt- und Adress-Stammdaten (Name, Firma, Kontakt, Adresse), nichts berechenbar"
+    }
+  }
+}

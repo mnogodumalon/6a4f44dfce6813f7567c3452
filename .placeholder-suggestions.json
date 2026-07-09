@@ -1,0 +1,37 @@
+{
+  "MonteureDialog.tsx": {
+    "monteur_vorname":  "z. B. Hans",
+    "monteur_nachname": "z. B. Müller",
+    "monteur_telefon":  "z. B. 030 123456",
+    "monteur_email":    "hans.mueller@example.com"
+  },
+  "AuftraegeDialog.tsx": {
+    "auftragstitel":         "z. B. Heizungserneuerung",
+    "auftragsnummer":        "z. B. AU-2026-001",
+    "kunde":                 "Aus Kundenliste wählen",
+    "baustelle_strasse":     "z. B. Hauptstraße",
+    "baustelle_hausnummer":  "z. B. 42",
+    "baustelle_plz":         "z. B. 10115",
+    "baustelle_ort":         "z. B. Berlin",
+    "arbeitsbeschreibung":   "Was muss gemacht werden? Besonderheiten, Materialien, Umfang...",
+    "monteur":               "Monteur aus Liste wählen",
+    "wunschtermin":          "Wann soll der Monteur kommen?",
+    "status":                "z. B. Offen, In Arbeit, Fertig"
+  },
+  "BaudokumentationDialog.tsx": {
+    "auftrag":           "Welcher Auftrag?",
+    "aufnahmedatum":     "Wann wurde dokumentiert?",
+    "notiz":             "Fotos, Besonderheiten, Befunde, Mängel..."
+  },
+  "KundenDialog.tsx": {
+    "vorname":      "z. B. Hans",
+    "nachname":     "z. B. Müller",
+    "firma":        "z. B. Müller GmbH",
+    "telefon":      "z. B. 030 123456",
+    "email":        "hans@example.com",
+    "strasse":      "z. B. Hauptstraße",
+    "hausnummer":   "z. B. 42",
+    "plz":          "z. B. 10115",
+    "ort":          "z. B. Berlin"
+  }
+}
